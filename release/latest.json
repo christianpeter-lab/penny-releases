@@ -2,12 +2,13 @@
   "version": "1.1.0",
   "minSupported": "1.1.0",
   "apkUrl": "https://github.com/christianpeter-lab/penny-releases/releases/download/v1.1.0/viewonce-1.1.0.apk",
-  "sha256": "9c7ec657a70fd8ce485a0eec1dea006eda0c07c674d3c9c145a6af4123510be5",
-  "sha256ArmeabiV7a": "618a3a9d05e3bc569b6e864c27c43603168b4ac310005126054ba24f88a07db1",
+  "sha256": "a13e2acc3a802f8410384dd7e7b51282a0ae93783e169a47d7f19b47d7028cf7",
+  "sha256ArmeabiV7a": "c839d9c89c563b29c1295254d299f12e6db0f0cfa74d0641fc9947d8f83dd6d5",
   "abi": "arm64-v8a",
   "engineVersion": 23,
   "engineUrl": "https://github.com/christianpeter-lab/penny-releases/releases/download/v1.1.0/engine-23.zip",
   "engineSha256": "70fc2b40ddad2603768130a90eac4f0f8cd8edc52ebd2217cf9f0dc7de4ad6c2",
-  "notes": "Bloc B (onboarding + CGU, parrainage, test de la liaison, mises a jour in-app) + Bloc C (APK allege, OTA moteur, ABI 32 bits) + finitions Penny 1.1.0 : logo officiel, grille tarifaire (500 / 1 500 / 3 500 / 10 000 FCFA), interrupteur maitre d'export galerie, verrouillage obligatoire (Code PIN + empreinte), CGU v1.2, album Penny et prefixe PENNY-, moteur v23. Correctifs session 47 : empreinte enfin detectee (permission USE_BIOMETRIC + repli capteur), plus de faux message 'Code PIN modifie', accueil aligne et sans icones generees, logo cliquable avec slogan, CGU clarifiees + article 16 usage professionnel.",
-  "publishedAt": "2026-12-31T10:55:00Z"
+  "notes": "Bloc B (onboarding + CGU, parrainage, test de la liaison, mises a jour in-app) + Bloc C (APK allege, OTA moteur, ABI 32 bits) + finitions Penny 1.1.0 : logo officiel, grille tarifaire (500 / 1 500 / 3 500 / 10 000 FCFA), interrupteur maitre d'export galerie, verrouillage obligatoire (Code PIN + empreinte), CGU v1.2, album Penny et prefixe PENNY-, moteur v23. Correctifs session 47 : empreinte enfin detectee (permission USE_BIOMETRIC + repli capteur), plus de faux message 'Code PIN modifie', logo cliquable avec slogan, CGU clarifiees + article 16 usage professionnel. Session 48 : accueil redessine (une seule carte tableau de bord : etat, compteur des vues uniques, raccourcis) et canal de mise a jour public dedie (depot penny-releases) pour que la verification des mises a jour fonctionne.",
+  "publishedAt": "2026-12-31T13:25:00Z",
+  "manifestUrl": "https://raw.githubusercontent.com/christianpeter-lab/penny-releases/main/release/latest.json"
 }
