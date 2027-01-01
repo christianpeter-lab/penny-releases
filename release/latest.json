@@ -10,5 +10,8 @@
   "engineSha256": "70fc2b40ddad2603768130a90eac4f0f8cd8edc52ebd2217cf9f0dc7de4ad6c2",
   "notes": "Bloc B (onboarding + CGU, parrainage, test de la liaison, mises a jour in-app) + Bloc C (APK allege, OTA moteur, ABI 32 bits) + finitions Penny 1.1.0 : logo officiel, grille tarifaire (500 / 1 500 / 3 500 / 10 000 FCFA), interrupteur maitre d'export galerie, verrouillage obligatoire (Code PIN + empreinte), CGU v1.2, album Penny et prefixe PENNY-, moteur v23. Correctifs session 47 : empreinte enfin detectee (permission USE_BIOMETRIC + repli capteur), plus de faux message 'Code PIN modifie', logo cliquable avec slogan, CGU clarifiees + article 16 usage professionnel. Session 48 : canal de mise a jour public dedie (depot penny-releases). Session 49 : accueil refondu en interface Bento sombre emeraude (carte Hero etat + badge abonnement, grille statistiques, actions rapides Parrainer / Test liaison, vignettes des dernieres vues uniques) et verification des mises a jour reparee (engineVersion numerique dans le manifeste).",
   "publishedAt": "2026-12-31T15:05:00Z",
-  "manifestUrl": "https://raw.githubusercontent.com/christianpeter-lab/penny-releases/main/release/latest.json"
+  "manifestUrl": "https://raw.githubusercontent.com/christianpeter-lab/penny-releases/main/release/latest.json",
+  "revokedDevices": [
+    "VO-ZZ99-QQ11"
+  ]
 }
